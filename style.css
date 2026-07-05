@@ -1,0 +1,158 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f3f6fb;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(90deg,#004aad,#00aaff);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:42px;
+    letter-spacing:2px;
+}
+
+header p{
+    margin-top:8px;
+}
+
+/* NAV - STICKY */
+nav{
+    background:#003366;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+nav li{
+    width:180px;
+}
+
+nav a{
+    display:block;
+    padding:15px;
+    text-align:center;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#00aaff;
+    transform:scale(1.05);
+}
+
+/* SLIDESHOW */
+.hero{
+    position:relative;
+    overflow:hidden;
+}
+
+.slides{
+    display:flex;
+    width:300%;
+    animation:slide 12s infinite;
+}
+
+.slides img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+}
+
+@keyframes slide{
+    0%{transform:translateX(0);}
+    33%{transform:translateX(-100%);}
+    66%{transform:translateX(-200%);}
+    100%{transform:translateX(0);}
+}
+
+/* MAIN */
+main{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+h2{
+    color:#004aad;
+    margin-bottom:20px;
+}
+
+/* CARDS */
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+    color:#004aad;
+}
+
+.card p{
+    padding:0 10px 15px;
+    line-height:1.6;
+}
+
+/* FOOTER */
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav ul{
+        flex-direction:column;
+    }
+
+    nav li{
+        width:100%;
+    }
+
+    header h1{
+        font-size:28px;
+    }
+}
